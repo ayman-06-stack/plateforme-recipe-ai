@@ -9,11 +9,9 @@ export default function PredefinedRecipesPage() {
     const res = await api.get('/recipes/predefined');
     setRecipes(res.data);
   };
-
   useEffect(() => {
     fetchRecipes();
   }, []);
-
   return (
     <Layout title="Recettes prédéfinies">
       <h1 className="text-2xl font-bold mb-4">Catalogue de recettes</h1>

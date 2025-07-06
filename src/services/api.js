@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:8000', // change selon ton backend
+  baseURL: 'http://localhost:8000',
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json',
@@ -11,7 +11,6 @@ const api = axios.create({
   }
 });
 
-// ✅ Injecter le token dans toutes les requêtes
 api.interceptors.request.use(
   config => {
     const token = localStorage.getItem('token');
@@ -32,7 +31,7 @@ api.interceptors.request.use(
   error => Promise.reject(error)
 );
 
-// ❌ Intercepter les erreurs 401 pour logout automatique
+//  Intercepter les erreurs 401 pour logout automatique
 api.interceptors.response.use(
   response => response,
   error => {

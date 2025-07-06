@@ -257,17 +257,17 @@ export default function Dashboard() {
             error={errors.stats}
           />
           <StatCard 
-            icon={<Rocket className="h-6 w-6 text-purple-600" />}
-            title="Recettes IA"
+            icon={<CheckCircle className="h-6 w-6 text-green-600" />}
+            title="Cours complet"
             value={stats.generatedRecipes}
-            description="générées ce mois"
+            description="complet ce mois"
             color="purple"
             loading={loadingStates.stats}
             error={errors.stats}
           />
           <StatCard 
-            icon={<CheckCircle className="h-6 w-6 text-green-600" />}
-            title="Cours terminés"
+            icon={<Rocket className="h-6 w-6 text-purple-600" />}
+            title="Cours Générés"
             value={stats.completedCourses}
             description="dans votre parcours"
             color="green"

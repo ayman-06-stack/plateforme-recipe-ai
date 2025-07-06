@@ -1,4 +1,3 @@
-// components/CourseGenerationStatus.jsx
 import React, { useEffect, useState } from 'react';
 import { Loader2, AlertCircle, CheckCircle } from 'lucide-react';
 import axios from 'axios';
@@ -95,7 +94,7 @@ export default function CourseGenerationStatus({ courseId, onCompleted }) {
         <div className="mt-2">
           <button 
             className="px-3 py-1 bg-blue-600 text-white rounded-md text-sm"
-            onClick={() => {/* Implémenter la logique pour réessayer */}}
+            onClick={() => {/*  */}}
           >
             Réessayer
           </button>
