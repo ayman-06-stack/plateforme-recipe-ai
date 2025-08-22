@@ -72,8 +72,7 @@ export default function Layout({ children, navigate, onLogout }) {
     { icon: <Heart size={20} />, text: 'Favoris', path: '/favorites' },
     { icon: <ShoppingCart size={20} />, text: 'Liste de courses', path: '/shopping-list' },
     { icon: <Book size={20} />, text: 'Cours culinaires', path: '/courses' },
-    { icon: <User size={20} />, text: 'Profil', path: '/profile' },
-    { icon: <Settings size={20} />, text: 'Paramètres', path: '/settings' }
+    { icon: <User size={20} />, text: 'Profil', path: '/profile' }
   ];
 
   // Filtrer les éléments du menu en fonction du terme de recherche
